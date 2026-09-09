@@ -189,13 +189,6 @@ public class LaunchGame {
 				}
 			}
 		}
-		
-		
-		
-	
-		
-		
-	
 
 	}
 
